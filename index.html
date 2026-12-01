@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CarePoint | Appointment Portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="brand-mark">+</span> CarePoint</div><div id="userArea"></div></header>
+<main class="container">
+<section class="hero"><div><p class="eyebrow">PATIENT CARE, MADE SIMPLE</p><h1>Your health.<br><span>On your schedule.</span></h1><p>Book, manage, and keep track of your appointments in one place.</p></div><div class="hero-art">✚<div class="pulse"></div></div></section>
+<div id="notice" class="notice hidden"></div>
+<section id="auth" class="panel auth-panel">
+<div class="auth-tabs"><button class="tab active" id="loginTab">Login</button><button class="tab" id="registerTab">Create account</button></div>
+<form id="authForm"><div id="nameField" class="hidden"><label>Full name</label><input name="name" autocomplete="name"></div><label>Email</label><input name="email" type="email" required autocomplete="email"><label>Password</label><input name="password" type="password" required minlength="8" autocomplete="current-password"><button class="primary full" id="authSubmit">Log in</button></form>
+<p class="muted small">Demo: create a patient account to use the portal.</p>
+</section>
+<section id="dashboard" class="hidden">
+<div class="dashboard-head"><div><p class="eyebrow">YOUR DASHBOARD</p><h2>Welcome, <span id="welcomeName"></span></h2></div><button class="primary" id="newAppointmentBtn">+ Book appointment</button></div>
+<div class="stats"><div class="stat"><span>Appointments</span><strong id="totalCount">0</strong></div><div class="stat"><span>Upcoming</span><strong id="upcomingCount">0</strong></div><div class="stat"><span>Completed</span><strong id="completedCount">0</strong></div></div>
+<section class="panel"><div class="panel-head"><h3>Your appointments</h3><button class="ghost" id="refreshBtn">Refresh</button></div><div id="appointments" class="appointment-list"></div></section>
+</section>
+<div id="bookingModal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><p class="eyebrow">NEW APPOINTMENT</p><h2>Book a visit</h2><form id="bookingForm"><label>Choose doctor</label><select name="doctor_id" required id="doctorSelect"></select><label>Date and time</label><input type="datetime-local" name="appointment_date" required><label>Reason for visit</label><textarea name="reason" rows="3" required minlength="3" maxlength="500" placeholder="Briefly describe why you need an appointment"></textarea><button class="primary full">Confirm appointment</button></form></div></div>
+</main><footer>CarePoint • CSCI 5436 Final Term Project • Demo application</footer>
+<script src="app.js"></script>
+</body></html>
