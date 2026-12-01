@@ -86,14 +86,4 @@ JOIN users p ON a.patient_id=p.id
 JOIN doctors d ON a.doctor_id=d.id;
 ```
 
-## Suggested 20-minute presentation
-- 0–2 min: project overview and problem statement
-- 2–5 min: register/login and explain password hashing/session
-- 5–9 min: book appointment and show validation
-- 9–12 min: dashboard/read operation and JOIN result
-- 12–15 min: update/reschedule and delete/cancel
-- 15–17 min: show security fixes in code
-- 17–19 min: show scalability (pool, indexes, pagination)
-- 19–20 min: questions
 
-This is a class demo starter, not production medical software. Do not store real patient data.
